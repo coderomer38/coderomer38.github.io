@@ -1,0 +1,11 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.coderomer38.kktckampus",
+      "sha256_cert_fingerprints":
+        ["D3:69:0F:D6:96:78:70:8B:44:AA:1D:40:E0:C0:0A:14:FA:B5:42:3C:3C:21:3F:F2:B6:62:6A:CA:6D:80:00:AA"]
+    }
+  }
+]
